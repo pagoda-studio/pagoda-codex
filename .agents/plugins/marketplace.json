@@ -1,0 +1,20 @@
+{
+  "name": "pagoda-studio",
+  "interface": {
+    "displayName": "Pagoda Studio"
+  },
+  "plugins": [
+    {
+      "name": "pagoda",
+      "source": {
+        "source": "local",
+        "path": "./plugins/pagoda"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}

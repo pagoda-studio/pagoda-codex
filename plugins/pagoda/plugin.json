@@ -1,0 +1,23 @@
+{
+  "name": "pagoda",
+  "version": "0.15.0",
+  "author": {
+    "name": "Pagoda Enterprise"
+  },
+  "description": "Draft questions for your chatbot or voice assistant from files you approve. Review the expected answers and sources before sharing a suite with Pagoda.",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Pagoda",
+        "shortDescription": "Draft test questions for your chatbot or voice assistant.",
+        "longDescription": "Discover what your bot supports, trace answers to approved files and review a draft locally. Connect your own Pagoda workspace when you want to register a suite or review authorized checks.",
+        "category": "Developer Tools",
+        "brandColor": "#10584B",
+        "defaultPrompt": [
+          "Help me draft questions for my bot. Ask which files you can read first. Keep the draft local."
+        ]
+      }
+    }
+  }
+}
